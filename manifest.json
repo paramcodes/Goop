@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Goop",
+  "version": "1.0",
+  "description": "Summarize any webpage using Goop",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+        "matches": ["<all_urls>"],
+        "js": ["content.js"]
+    }
+    ],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "image.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
